@@ -1,4 +1,4 @@
-# 💫 About Me
+# 👨‍💻 About Me
 
 # Arunmozhi Varman
 
@@ -141,6 +141,8 @@ Always open to interesting conversations, open-source collaborations, and exchan
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/arunvarma.tech)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/arunmozhivarmank/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AMV0027)
+
+![EndBanner](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWl4dWNscGp2eDY3MTR1Zzd4MWxhM3lrdXM1aXZ2Y243b3ltcjA2cCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/EWN2dlnVySsbJm5iEc/giphy.gif)
 
 ---
 
